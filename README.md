@@ -45,6 +45,32 @@ My work centers on building reliable, well-structured software and on exploring 
 | 🔍 **Explainable AI** | Transparent models and decision support systems |
 | 🛠️ **AI-Assisted Software Engineering** | Using AI to improve how software is built |
 
+---
+
+## Related Work
+
+### [NeSy-X](https://github.com/nemanjaASE/NeSy-X)
+
+**Neuro-Symbolic eXplainable Framework for Diagnostic Support**, developed as part of my master's thesis.
+
+A language model extracts symptoms from free text, embeddings map them to ontology concepts, and a Neo4j knowledge graph ranks and filters candidate diseases using explicit rules. Each result comes with an explanation of why a disease was ranked or excluded.
+
+`Python` `FastAPI` `Neo4j` `React` `Ollama` · [Project site](https://nemanjaase.github.io/NeSy-X/) · [Source code](https://github.com/nemanjaASE/NeSy-X)
+
+> Research prototype, not intended for medical diagnosis.
+
+---
+
+## What I Teach
+
+| Subject | Materials | What students work with |
+|---------|-----------|-------------------------|
+| ☁️ **Cloud Computing** | [smart-grid-cloud](https://github.com/nemanjaASE/smart-grid-cloud) | Power grid monitoring with .NET 8, Azure Functions, Azure Storage, and SignalR |
+| 🌐 **Distributed Systems** | [drs](https://github.com/nemanjaASE/drs) | Web applications with Flask, React, MySQL, and MongoDB |
+| 🛡️ **Cyber Security** | [mithridates](https://github.com/nemanjaASE/mithridates) | Real attacks on local demos, each in a vulnerable and a fixed version: SQL injection, prompt injection, and an attack on an industrial control system |
+
+---
+
 ## Focus Areas
 
 - **Backend Development** — API design, service architecture, and data-driven applications
@@ -58,8 +84,8 @@ My work centers on building reliable, well-structured software and on exploring 
 ## GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nemanjaASE&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nemanjaASE&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170" src="profile/stats.svg" alt="GitHub Stats" />
+  <img height="170" src="profile/top-langs.svg" alt="Top Languages" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=nemanjaASE&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br/>
